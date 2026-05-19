@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --sanctuary-cream: #FFF9F0;
+  --covenant-green: #00674F;
+  --covenant-green-soft: #015C46;
+  --covenant-green-dark: #004D3B;
+  --ceremonial-burgundy: #6E140A;
+  --antique-gold: #C89A5D;
+  --antique-gold-light: #D9B07A;
+  --soft-sage: #E6F3EC;
+  --warm-white: #FFFFFF;
+  --stone-text: #6F756F;
+  --stone-text-dark: #3D3D3D;
+  --soft-border: #E7DED1;
+  --soft-border-dark: #D4C9BA;
+}
+
+html {
+  background-color: var(--sanctuary-cream);
+  color: var(--stone-text-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--sanctuary-cream);
+}
+
+::selection {
+  background-color: var(--antique-gold);
+  color: var(--warm-white);
+}
